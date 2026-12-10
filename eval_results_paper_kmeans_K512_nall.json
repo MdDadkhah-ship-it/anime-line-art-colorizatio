@@ -1,0 +1,15 @@
+{
+ "weights": "/content/drive/MyDrive/colorization_project/anime_paper/best_paper_kmeans_K512_nall.pth",
+ "val": {
+  "loss": 4.819308767063157,
+  "acc": 0.41748790648491324,
+  "l1": 0.08376578123049945,
+  "l1_floor": 0.012824708714618837
+ },
+ "test": {
+  "loss": 4.841509428010841,
+  "acc": 0.4184030379243563,
+  "l1": 0.08410958048318774,
+  "l1_floor": 0.013067549072227038
+ }
+}
