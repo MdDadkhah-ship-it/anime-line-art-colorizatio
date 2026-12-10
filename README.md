@@ -54,6 +54,14 @@ Typical failure: the overall color of a character (for example hair color) is of
 
 ![Selected test samples](test_samples_paper_kmeans_K512_nall%20%281%29.png)
 
+### Pretrained Model
+
+The trained model weights are available in the [v1.0.0 GitHub Release](https://github.com/MdDadkhah-ship-it/anime-line-art-colorizatio/releases/tag/v1.0.0).
+
+**Download:** `best_paper_kmeans_K512_nall.pth`
+
+The pretrained weights can be used for inference without retraining the model.
+
 ---
 
 ## Architecture
