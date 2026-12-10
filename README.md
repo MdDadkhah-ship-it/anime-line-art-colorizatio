@@ -50,6 +50,10 @@ The pipeline:
 
 Typical failure: the overall color of a character (for example hair color) is often wrong, because a line drawing alone does not say what color the hair is.
 
+### Visual Results
+
+![Selected test samples](test_samples_paper_kmeans_K512_nall%20%281%29.png)
+
 ---
 
 ## Architecture
